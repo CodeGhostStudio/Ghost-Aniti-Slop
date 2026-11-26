@@ -1,0 +1,42 @@
+{
+  "name": "@digitalghost8/no-slop",
+  "version": "1.0.0",
+  "description": "A zero-runtime-dependency TypeScript library and CLI for finding filler and vague phrasing in text.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "no-slop": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build && npm run typecheck"
+  },
+  "devDependencies": {
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2"
+  },
+  "keywords": [
+    "writing",
+    "lint",
+    "cli",
+    "typescript",
+    "style",
+    "copywriting"
+  ]
+}
